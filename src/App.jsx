@@ -182,7 +182,7 @@ function Home() {
   return (
     <>
       {/* Hero: 2-column responsive grid */}
-      <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 md:py-0">
+      <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-0 md:py-10">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3 sm:gap-6 items-stretch">
           {/* Left: Video background card */}
           <div className="relative min-h-[42vh] md:min-h-[60vh] overflow-hidden rounded-none sm:rounded-2xl shadow-md -mx-4 sm:mx-0">
